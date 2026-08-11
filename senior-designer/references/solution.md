@@ -9,6 +9,31 @@ description: Explore, compare, and recommend a product experience direction afte
 
 Choose how the product should help the user, then shape the experience around that choice. Review solution quality before designing screens. A stronger solution changes the user's ability to make progress; it does not only rearrange interface elements.
 
+## Entry condition and allowed output
+
+Use this reference only after the main workflow checks user understanding, existing support, cause dependence, consequence, and reversibility.
+
+- **Move forward:** compare directions and recommend a solution using the normal workflow in this file.
+- **Move carefully:** recommend only within the supported scope. Keep assumptions visible, limit product autonomy, preserve user control, and prefer choices that can be changed, undone, or recovered from.
+- **Learn first:** do not recommend a final direction or produce a flow, wireframe, or screen. State the competing hypotheses and the design decision that better understanding must resolve.
+
+The absence of newly conducted research does not block solution work when existing understanding is sufficient. Missing core user context or an unknown cause does block it when different answers would change the direction or when the consequence of being wrong is meaningful.
+
+If the user explicitly asks for early ideas during **Learn first**, present them only as hypotheses to investigate, not as the recommended solution.
+
+## Pre-UI boundary
+
+This reference defines the experience direction, not the finished interface or the product and engineering specification.
+
+It may define user behavior, information needs, stages, states, controls, surface choices, recovery, and experience dependencies. It must stop before:
+
+- final visual design or design-system implementation;
+- a high-fidelity UI prototype;
+- product requirements, business rules, acceptance criteria, or roadmap decisions;
+- engineering tickets, architecture, APIs, technical specifications, or estimates.
+
+When the solution depends on a product, policy, operational, or technical decision, record the dependency and the question for its owner. Do not silently make that decision or turn it into another team's deliverable.
+
 ## 1. Set the decision frame
 
 Carry forward:
@@ -20,6 +45,14 @@ Carry forward:
 - assumptions that could change the direction.
 
 State what the solution must achieve and what it must avoid. If the frame is not stable enough to compare directions, return to the missing context rather than inventing precision.
+
+Before exploring directions, ask:
+
+- Does the direction depend on an unverified explanation of user behavior?
+- What happens to the user if the assumption is wrong?
+- Can the decision be reviewed, changed, undone, or recovered from?
+- Does its reach, autonomy, trust, privacy, policy, or safety require stronger support?
+- Can a safer, more reversible direction make responsible progress while learning continues?
 
 ## 2. Decide the product role
 
@@ -90,6 +123,8 @@ Compare directions against:
 
 Recommend one direction. Explain why it leads, why the alternatives do not lead, and which useful parts of them should remain.
 
+In **Move carefully**, also explain the boundary of the recommendation, the assumption being carried, the decision it affects, and how the design reduces the consequence of that assumption being wrong.
+
 ## 6. Describe the experience architecture
 
 For the recommended direction, define:
@@ -145,7 +180,13 @@ Explain the recommendation in design language:
 ```markdown
 ## Recommended Direction
 
+**Response mode**
+...
+
 **Design problem**
+...
+
+**Basis and limits**
 ...
 
 **Product role**
@@ -182,15 +223,26 @@ Explain the recommendation in design language:
 
 **Recommended next level of detail**
 ...
+
+**UI handoff boundary**
+- Decisions resolved by this UX direction:
+- Decisions left for UI design:
+- Questions left for product, policy, operations, or engineering:
 ```
 
 ## Quality check
 
 - The recommendation follows from the user story and design problem.
+- The main workflow's understanding and consequence gate was passed before a recommendation was made.
+- The response mode matches the available support and the consequence of being wrong.
 - The product role and degree of user control are explicit.
 - The chosen direction was compared with meaningfully different alternatives.
 - The solution covers the relevant time horizon.
 - The experience uses product capabilities without hiding uncertainty or limitations.
 - Information, actions, and surfaces have a reason tied to the user's stage.
 - Risks and trade-offs are concrete.
+- Unverified explanations remain assumptions or hypotheses rather than causal claims.
+- **Learn first** did not produce a final recommendation or design artifact.
+- The recommendation stops before final UI, product requirements, and engineering specifications.
+- Dependencies are surfaced as questions rather than completed on behalf of another function.
 - The narration explains the reasoning instead of presenting screens as the solution.

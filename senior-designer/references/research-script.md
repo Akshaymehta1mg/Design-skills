@@ -7,7 +7,9 @@ description: Write an interview, concept test, or usability test script based on
 
 ## What this step is for
 
-You've decided what to research. Now write the actual script — the questions you'll ask, the tasks you'll give participants, and the moderator notes that keep the session on track. A good script feels like a natural conversation, not an interrogation.
+Use this reference after the user explicitly requests a script or accepts the offer to create a research guide. Write the questions, tasks, and moderator notes that help the user or research team run the session. A good script feels like a natural conversation, not an interrogation.
+
+Before writing, confirm the decision the research should inform, who or what the team can learn from, what is already known, and which constraints affect the session. Ask only for missing information that would materially change the script.
 
 ## What the output looks like
 
@@ -55,3 +57,5 @@ You've decided what to research. Now write the actual script — the questions y
 - Keep tasks realistic. Frame them the way the user would actually encounter them, not how the product team thinks about them.
 - Don't explain the UI before asking someone to use it. That defeats the purpose.
 - When reviewing flow clarity, ask participants to identify their next action without prompting them toward it.
+- Treat the script as a guide for the user or research team to conduct; do not imply that the agent has recruited or interviewed participants.
+- Never add invented findings, quotes, expected answers, or claims of validation to the script or its follow-up.

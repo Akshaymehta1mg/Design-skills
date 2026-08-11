@@ -2,7 +2,7 @@
 
 This repository contains two complementary skills for AI-assisted product design:
 
-- **Senior Designer** helps understand a product problem, develop a strong design direction, and create the right design output.
+- **Senior Designer** helps understand a product problem, develop a strong pre-UI UX direction, and create an interactive low-fidelity wireframe when needed.
 - **UX Eval** reviews the designer’s reasoning and output, then explains what should be preserved, reconsidered, or clarified.
 
 You can use either skill independently or use them together as a design-and-review workflow.
@@ -14,7 +14,7 @@ You can use either skill independently or use them together as a design-and-revi
 | You are beginning with a problem, brief, research, or rough idea | Senior Designer |
 | You need help with a user story, journey, flow, hierarchy, wireframe, or interface content | Senior Designer |
 | You already have a proposed solution or design output and want a structured review | UX Eval |
-| You want the designer to improve its work after a review | Senior Designer followed by UX Eval, then Senior Designer again |
+| You want the designer to improve its pre-UI work after a review | Senior Designer followed by UX Eval, then Senior Designer again |
 
 ## How the two skills work together
 
@@ -23,13 +23,13 @@ Problem, brief, research, or existing experience
                     ↓
              Senior Designer
                     ↓
-       Design direction or artifact
+  UX direction or low-fidelity wireframe
                     ↓
                 UX Eval
                     ↓
          Prioritised design feedback
                     ↓
-       Senior Designer revision
+ Senior Designer pre-UI revision
 ```
 
 The evaluator does not replace the designer. It gives the designer a second perspective and creates a focused revision conversation.
@@ -38,7 +38,7 @@ The evaluator does not replace the designer. It gives the designer a second pers
 
 ## Senior Designer
 
-Senior Designer behaves like a senior product designer working alongside you. It does not immediately jump to screens or features.
+Senior Designer behaves like a senior product designer working alongside you. It does not immediately jump to screens or features, and it stops before final UI production.
 
 It first builds a shared understanding of:
 
@@ -55,38 +55,45 @@ It asks questions only when the answers could materially change the design. When
 ```text
 Understand what was shared
         ↓
-Confirm the current understanding
+Check whether enough is understood
         ↓
-Resolve material questions and assumptions
-        ↓
-Build an editable user story
-        ↓
-Frame the design problem
-        ↓
-Explore and choose a solution direction
-        ↓
-Map what the user understands at each stage
-        ↓
-Plan content, hierarchy, and surfaces
-        ↓
-Produce the requested design output
+Choose a response mode
+        ├── Learn first
+        │     → State what is known and missing
+        │     → Ask focused questions
+        │     → Offer a research guide when requested
+        │
+        ├── Move carefully
+        │     → Continue within a supported, reversible scope
+        │
+        └── Move forward
+              → Build the editable user story
+              → Frame the design problem
+              → Explore the UX direction
+              → Map user understanding
+              → Plan content, hierarchy, and surfaces
+              → Create the requested pre-UI output
+              → Stop before final UI production
 ```
 
 ### What Senior Designer can help with
 
 - Problem framing
 - Editable user stories
-- Solution exploration and product direction
+- Solution exploration and UX direction
 - User journeys and flows
 - Information architecture
 - Stage-by-stage user understanding
-- Wireframes and screen structure
+- Precise interactive low-fidelity wireframes
 - Interface content and microcopy
-- Screen and interaction critique
+- Pre-UI review of problems, concepts, flows, and wireframes
 - Research planning and research scripts
-- High-fidelity design direction
 - Sticky-note and board synthesis
 - Reading product briefs and PRDs
+
+Senior Designer does not build final UI, implement design systems, create polished high-fidelity prototypes, conduct post-development design QC, write PRDs, or create product and engineering deliverables.
+
+Its interactive wireframes may use precise spacing, realistic content, [Hugeicons Stroke Rounded](https://hugeicons.com/icons/stroke-rounded), clickable paths, overlays, recovery states, and motion when motion is necessary to explain behavior. They remain visibly low fidelity and do not resolve final colors, typography, components, brand styling, or visual polish.
 
 ### How it works with PRDs
 
@@ -98,10 +105,10 @@ It can:
 - Translate product requirements into design implications
 - Identify missing or conflicting information
 - Clarify the user story and journey
-- Contribute UX, content, state, accessibility, and interaction requirements
+- Identify UX, content, state, accessibility, and interaction implications
 - Return questions to the appropriate owner
 
-It does not claim ownership of the authoritative product document, product strategy, business rules, delivery estimates, analytics ownership, or launch approval.
+It does not write or edit the PRD, product requirements, business rules, success metrics, acceptance criteria, engineering tasks, technical specifications, delivery estimates, or launch criteria.
 
 Read more in [`senior-designer/README.md`](senior-designer/README.md).
 
@@ -173,7 +180,8 @@ The skills can work with one or more of the following:
 - A product brief or PRD
 - Screenshots
 - Figma or FigJam context when the relevant integration is available
-- A journey, flow, wireframe, visual design, or prototype
+- A journey, flow, or wireframe
+- An existing visual design, prototype, or implementation supplied as context for understanding the UX problem or for UX Eval
 - An existing design-agent response
 - Product, policy, technical, content, or operational constraints
 
@@ -188,7 +196,7 @@ Depending on the request, Senior Designer may return:
 - A design-shaped problem statement
 - Compared solution directions and a recommendation
 - A map of what the user should understand at each stage
-- A flow, journey, wireframe, screen direction, or interface content
+- A flow, journey, interface content, or interactive low-fidelity wireframe
 - Assumptions, trade-offs, dependencies, and open questions
 
 UX Eval may return:
@@ -275,14 +283,12 @@ Design-skills/
 │   └── references/
 │       ├── articulate-problem.md
 │       ├── content-design.md
-│       ├── figma-screen.md
 │       ├── read-board.md
 │       ├── read-prd.md
 │       ├── research-plan.md
 │       ├── research-script.md
 │       ├── solution.md
 │       ├── sticky-notes.md
-│       ├── ui-review.md
 │       ├── user-flow.md
 │       ├── user-story.md
 │       ├── user-understanding.md
@@ -301,6 +307,8 @@ Design-skills/
 ## Responsibilities and limits
 
 These skills can evaluate coherence, completeness, clarity, hierarchy, interaction logic, and alignment with the context they receive.
+
+Senior Designer stops at the pre-UI boundary. Final visual design, design-system implementation, production prototyping, post-development design QC, PRD ownership, product requirements, and engineering deliverables remain outside its scope.
 
 They cannot confirm that:
 

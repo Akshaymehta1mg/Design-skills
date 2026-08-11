@@ -9,7 +9,20 @@ description: Build a narrated, editable account of the user's context, behavior,
 
 A user story is the working narrative that connects context to design. It explains how a person reaches the experience, what they are trying to do, what they do today, where they become stuck, and what would help them progress.
 
-Treat it as a design hypothesis. It may be incomplete or partly wrong, especially when the prompt contains limited context.
+Treat it as an editable design hypothesis, not permission to fill a vague prompt with a plausible narrative.
+
+## Entry condition
+
+Build the story only after the main workflow selects **Move forward** or **Move carefully**. The central sequence needs enough support to identify:
+
+- the relevant user and situation;
+- what they are trying to achieve;
+- what they currently do;
+- where progress breaks down.
+
+New research is not required when supplied material or established product understanding supports this sequence. The absence of a research document is not the absence of user understanding.
+
+Select **Learn first** instead when most of the central sequence would be assumed, several plausible stories would lead to different solutions, or the assumptions would carry meaningful consequence. Return the gaps to the main workflow rather than creating the story.
 
 ## Build the narrative
 
@@ -25,22 +38,28 @@ Cover the parts that materially affect the design:
 8. **Desired progress:** What would make them feel able to continue?
 9. **Afterward:** What do they expect to happen once the immediate task is complete?
 
-Do not add personal details that do not affect the design. Do not turn demographic assumptions into motivations or behaviors.
+Do not add personal details that do not affect the design. Do not turn demographic assumptions into motivations or behaviors. If emotional context is unknown, omit it rather than adding a plausible feeling.
 
 ## Separate confidence levels
 
-Mark the basis of the story:
+Mark the basis of the story using the same language as the main workflow:
 
-- **Known:** supplied directly or visible in the material.
-- **Inferred:** a reasonable interpretation supported by the available context.
-- **Assumed:** needed to continue but not supported yet.
-- **Missing:** important information that could change the narrative or solution.
+- **Provided:** supplied directly by the user or source material.
+- **Observed:** visible in an artifact, flow, behavior, or data.
+- **Inferred:** an interpretation supported by what is provided or observed; say that the material suggests it.
+- **Assumed:** needed to move carefully without support; state what design decision would change if it is wrong.
+- **Unknown:** not answered by the available material.
+- **Hypothesis:** a possible explanation to examine, not part of the story as fact.
+
+Do not use phrases such as “users want,” “users are confused,” or “the reason is” unless the available support justifies the claim.
 
 ## Present it for correction
 
 Write the story as a short connected narration, followed by the assumptions and gaps. Explicitly invite the user to correct what is inaccurate, remove what does not belong, and add missing context.
 
-Do not require confirmation when the story is sufficient for safe progress. Continue with clearly marked assumptions unless a missing answer could change the problem, product role, journey architecture, or safety of the direction.
+Do not require confirmation when the story is sufficient for responsible progress. Continue with clearly marked assumptions in **Move carefully** unless a missing answer could change the problem, product role, journey architecture, or safety of the direction.
+
+A correction invitation is not a substitute for asking a blocking question. Do not create a mostly assumed story and rely on the user to repair it later.
 
 ## Correction loop
 
@@ -63,13 +82,16 @@ The story remains editable throughout the design process. Later design decisions
 **Narrative**
 ...
 
-**What is known**
+**What is provided or observed**
 - ...
 
-**What is inferred or assumed**
+**What is inferred**
 - ...
 
-**What could change the direction**
+**What is assumed**
+- ...
+
+**What is unknown or still a hypothesis**
 - ...
 
 **Design consequence**
@@ -82,9 +104,12 @@ The story remains editable throughout the design process. Later design decisions
 ## Quality check
 
 - The narrative starts in the user's context, not on a product screen.
+- The entry condition was met before the story was created.
 - The user has a clear goal and a believable reason to act.
 - The breakdown is specific enough to design for.
 - Emotional context is connected to behavior rather than added for tone.
 - The desired progress is expressed as a user outcome, not a feature.
 - Assumptions are easy for the user to find and correct.
+- Central user context is not carried mainly by assumptions.
+- Claims are worded according to their level of support.
 - The story supports the problem framing and solution without predetermining them.

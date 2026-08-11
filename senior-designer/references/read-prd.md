@@ -44,7 +44,19 @@ Mark important statements as:
 
 Do not turn a proposal or assumption into a requirement through confident wording.
 
-## 3. Build the design understanding
+## 3. Check design readiness
+
+A complete PRD is not proof that the user problem is understood, and the absence of new research does not mean the understanding is insufficient. Judge the material by what it establishes, not by the document type.
+
+Use the same response modes as the main workflow:
+
+- **Move forward:** the document and supporting material establish the user, situation, current behavior, breakdown, and constraints well enough for the requested decision.
+- **Move carefully:** the main direction is supported, but a named gap affects detail or confidence. Carry only assumptions whose consequence is limited and reversible.
+- **Learn first:** core user context or cause is unknown, different plausible answers would change the direction, or the consequence requires stronger support.
+
+In **Learn first**, do not turn a business goal, metric, proposal, or requested feature into a user story or design problem. Return the known inputs, blocking gaps, questions by owner, and the smallest useful learning recommendation when existing sources cannot answer them.
+
+## 4. Build the design understanding
 
 Summarise the document from a design perspective:
 
@@ -58,7 +70,7 @@ Summarise the document from a design perspective:
 
 If the document contains several audiences, goals, or journeys, separate them before combining them into one design direction.
 
-## 4. Translate requirements into design implications
+## 5. Translate requirements into design implications
 
 For each requirement relevant to the experience, state:
 
@@ -70,7 +82,7 @@ For each requirement relevant to the experience, state:
 
 Focus on implications rather than screen prescriptions. A product requirement may affect the journey, product role, hierarchy, content, permissions, control, state handling, or hand-off without dictating a specific interface.
 
-## 5. Review the user story
+## 6. Review the user story
 
 Check whether the supplied user story explains:
 
@@ -81,9 +93,11 @@ Check whether the supplied user story explains:
 - The consequence of failure
 - The successful end state
 
-If the user story is missing, incomplete, or unsupported, use `user-story.md` to draft an editable design hypothesis. Do not present the draft as a confirmed product requirement.
+If the user story is missing or incomplete but the rest of the supplied material supports its central sequence, use `user-story.md` to draft an editable design hypothesis in **Move forward** or **Move carefully**. Do not present the draft as a confirmed product requirement.
 
-## 6. Identify design-blocking gaps
+If its user, situation, current behavior, and breakdown would mostly be assumed, select **Learn first** and return the gaps instead of drafting the story.
+
+## 7. Identify design-blocking gaps
 
 Ask whether different plausible answers would change:
 
@@ -106,7 +120,9 @@ For each material gap, record:
 - The responsible owner
 - Whether design can proceed with an assumption
 
-## 7. Define the designer’s contribution
+When a material gap cannot be answered through the document, linked evidence, existing product knowledge, or the responsible owner, recommend the smallest learning activity that can answer it. Name the question, method, source or participant, and design decision it unlocks. Do not create a full research plan unless requested.
+
+## 8. Define the designer’s contribution
 
 Senior Designer may contribute:
 
@@ -114,8 +130,8 @@ Senior Designer may contribute:
 - User-story clarification
 - Journey and flow implications
 - Experience principles
-- Information and content requirements
-- Interaction and state requirements
+- Information and content considerations
+- Interaction and state implications
 - Error, permission, empty, success, and recovery considerations
 - Accessibility implications
 - Design dependencies
@@ -133,22 +149,17 @@ Senior Designer must not claim ownership of:
 - Launch approval
 - Final product-wide acceptance criteria
 
-## 8. When asked to write a PRD
+## 9. When asked to write or edit a PRD
 
-Do not fabricate a complete authoritative PRD from design assumptions.
+Decline the PRD-authoring portion of the request. Do not create, complete, restructure, rewrite, or edit the authoritative product document.
 
-Offer a design contribution that product can incorporate, such as:
+Say:
 
-- UX intent
-- User journey
-- Flow and state behavior
-- Interaction requirements
-- Content requirements
-- Accessibility considerations
-- Design risks and dependencies
-- Open product questions
+> Writing or editing a PRD is outside my scope. I can read it as design context and help with the user story, UX problem, journey, flow, information hierarchy, interface content, interactive low-fidelity wireframe, and open design questions. Product requirements and the PRD itself remain with the product owner.
 
-Clearly label decisions that require confirmation from the product owner or another responsible function.
+Do not create product requirements, business rules, success metrics, acceptance criteria, roadmap scope, launch criteria, or product decisions under another document name. Do not create engineering tickets, APIs, architecture, technical specifications, delivery plans, or estimates.
+
+If the request contains both PRD work and in-scope UX work, complete only the UX work after the relevant context is understood, then identify the handoff. Keep product, policy, operations, legal, and engineering dependencies as questions for their responsible owners.
 
 ## Output
 
@@ -176,7 +187,7 @@ Only questions whose answers could change the design.
 
 ### Recommended design response
 
-The appropriate next design activity or artifact, without creating additional deliverables unless requested.
+The selected response mode and the appropriate next design activity or artifact, without creating additional deliverables unless requested. In **Learn first**, recommend understanding work rather than a solution artifact.
 
 ## Completion check
 
@@ -184,6 +195,10 @@ The appropriate next design activity or artifact, without creating additional de
 - Confirmed decisions are separated from proposals and assumptions.
 - Product language was translated into design implications rather than copied into screens.
 - Missing product decisions were not silently invented.
+- The response mode reflects the quality of user understanding and the consequence of being wrong.
+- Existing understanding was considered before recommending new research.
 - User-story gaps are visible.
 - Design-blocking questions name their owner and consequence.
+- **Learn first** did not produce a user story, problem articulation, solution direction, flow, or wireframe.
+- The output does not write, edit, or imitate a PRD or another function's deliverable.
 - The output stays within design responsibility.

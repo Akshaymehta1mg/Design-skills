@@ -9,6 +9,8 @@ description: Turn an agreed user story and solution direction into a clear journ
 
 Map how the user moves from their entry situation to meaningful completion. A flow should communicate intent, decisions, system responses, alternate paths, and recovery. It should not be only a chain of screen names.
 
+The system behavior in this flow is conceptual UX behavior: what the user experiences and what the product needs to communicate. It is not an API flow, engineering state machine, technical architecture, implementation specification, or acceptance criteria.
+
 ## Before mapping
 
 Confirm:
@@ -113,4 +115,6 @@ Keep each node atomic. If a node contains multiple user decisions or system outc
 - Show alternate paths only when they matter to the design decision.
 - Keep navigation structure separate from temporary interface states.
 - Do not hide uncertainty inside a neat diagram; label assumptions and unresolved branches.
+- Describe dependencies on product rules, policy, operations, or technology as open decisions for the responsible owner; do not resolve them as requirements or engineering tasks.
+- Stop at experience behavior. Do not add APIs, data models, services, technical events, implementation logic, or delivery estimates.
 - The flow is complete when reviewers can explain what the user understands, decides, and experiences from entry through the relevant aftermath.

@@ -1,13 +1,15 @@
 ---
 name: wireframe
-description: Turn an agreed flow and comprehension sequence into low-to-mid-fidelity screen and surface structure.
+description: Turn an agreed flow and comprehension sequence into a precise, interactive low-fidelity wireframe without crossing into final UI design.
 ---
 
-# Wireframe
+# Interactive Low-Fidelity Wireframe
 
 ## Purpose
 
-A wireframe communicates experience structure before visual polish. It should make the content, hierarchy, actions, transitions, and surface choices reviewable. Evaluate it for those decisions rather than for final color, typography, imagery, or motion.
+A wireframe communicates how the UX solution works before finished UI production. It makes content, hierarchy, actions, states, transitions, and surface choices reviewable while remaining visibly low fidelity.
+
+The fidelity boundary is not static versus interactive. A wireframe may be precise and clickable. It becomes out of scope when it starts resolving final brand styling, design-system implementation, production components, or visual polish.
 
 ## Before drawing
 
@@ -18,9 +20,9 @@ Confirm:
 - the product role and degree of user control;
 - the main path, important branches, and recovery paths;
 - what the user should understand at each stage;
-- the product information, capabilities, and constraints that affect the screens.
+- the product information, capabilities, and constraints that affect the experience.
 
-If any of these are still assumptions, keep them visible in the specification.
+If any of these are still assumptions, keep them visible in the wireframe notes.
 
 ## Plan each stage
 
@@ -33,7 +35,7 @@ For every screen or surface, define:
 5. **Supporting information:** what helps the current decision without competing with it.
 6. **Conditional information:** what appears only when relevant.
 7. **Primary action:** the main action and its consequence.
-8. **Secondary actions:** alternate, defer, back, change, or recovery actions.
+8. **Secondary actions:** alternate, defer, back, change, cancel, or recovery actions.
 9. **What is deferred:** information or choices intentionally moved elsewhere.
 10. **Next state:** what the user and system expect after the action.
 
@@ -44,7 +46,7 @@ Order content according to the user's decision process:
 - orientation and current state;
 - the primary takeaway;
 - information required for the current decision;
-- reassurance, evidence, or explanation;
+- reassurance or explanation;
 - primary action;
 - secondary or reference details.
 
@@ -64,62 +66,64 @@ Classify each interaction intentionally:
 | Dialog | An immediate acknowledgement or bounded decision must interrupt the current action | The content requires exploration, comparison, or multiple steps |
 | System feedback | The product needs to show status or consequence without creating a new task | The user must make a considered decision or enter substantial information |
 
-Base the decision on:
+Base the choice on context continuity, task depth, decision weight, information volume, reversibility, interruption, navigation expectation, and accessibility.
 
-- context continuity;
-- task depth and duration;
-- decision weight;
-- information volume;
-- reversibility;
-- need to compare with parent content;
-- interruption cost;
-- navigation expectation;
-- accessibility and device constraints.
+## Wireframe craft
 
-Record the rationale for any surface that carries a consequential decision or could plausibly use another form.
+Low fidelity is not permission for careless construction. The wireframe should use:
 
-## Map interaction and states
+- accurate frame dimensions for the intended device;
+- precise and consistent spacing, alignment, grouping, and sizing;
+- a clear hierarchy expressed through position, scale, weight, and neutral contrast;
+- realistic interface content rather than placeholder text;
+- visually consistent controls and surface patterns;
+- icons from [Hugeicons Stroke Rounded](https://hugeicons.com/icons/stroke-rounded) when an icon is needed.
 
-Include only states relevant to the requested fidelity, but do not omit states that change understanding or recovery:
+Keep the visual language neutral and visibly unfinished. Do not resolve final colors, brand typography, illustration style, production components, design-system tokens, or decorative treatments.
 
-- default;
-- loading or processing;
-- empty or unavailable;
-- validation or error;
-- permission or consent;
-- partial completion;
-- success;
-- cancellation, undo, or recovery;
-- return or ongoing state.
+Existing product patterns may be inspected to preserve familiar behavior and structure. Do not query, map, or implement exact design-system components as part of the wireframe.
 
-Show how the user moves back, changes a prior decision, exits, and resumes when these behaviors matter.
+## Interaction and states
 
-## Use the product system
+An interactive HTML wireframe is allowed and often useful. Connect only interactions that help reviewers understand the solution:
 
-When an existing design system or product pattern library is available:
+- primary and secondary actions;
+- forward and back navigation;
+- meaningful decisions and branches;
+- bottom sheets, dialogs, and inline disclosures;
+- change, cancel, retry, undo, and recovery;
+- loading, processing, empty, unavailable, validation, error, success, and return states when they affect understanding;
+- important entry and completion transitions.
 
-1. Inspect the relevant components and composition patterns.
-2. Map wireframe elements to existing patterns before creating new structures.
-3. Preserve familiar behavior unless the problem requires a change.
-4. Document gaps rather than silently inventing replacements.
+Clickable behavior should demonstrate the UX logic, not imitate a finished product. The artifact must be described as an **interactive low-fidelity wireframe**, never as a final UI prototype or production-ready interface.
 
-At wireframe fidelity, component structure and behavior matter more than final styling.
+## Motion
 
-## Fidelity and delivery
+Use motion only when it explains behavior that would otherwise be unclear, such as:
 
-Match the output to the request:
+- how a contextual surface enters or exits;
+- how the user moves between important states;
+- how progress or processing changes;
+- how the system acknowledges an action;
+- how a reversible action is restored.
 
-- **Small structural wireframe:** show the minimum screens and content blocks needed to review the core idea.
-- **Flow wireframe:** show connected screens, decisions, alternate paths, and recovery.
-- **Detailed wireframe specification:** include content, states, interactions, component mapping, and responsive behavior.
-- **Interactive artifact:** make important navigation, branches, overlays, and back behavior usable.
+Keep motion simple, functional, and secondary to comprehension. Do not add decorative animation, brand expression, cinematic transitions, or production motion specifications.
 
-Use the user's requested medium. If none is specified, choose the lightest medium that makes the structural decision understandable. Do not add visual polish that implies decisions have been finalized when they have not.
+## Delivery
+
+Match the output to the request while staying within the fidelity ceiling:
+
+- **Small wireframe:** the minimum frames and content blocks needed to review the central idea.
+- **Flow wireframe:** connected frames, decisions, alternate paths, and recovery.
+- **Interactive HTML wireframe:** clickable states, overlays, branches, back behavior, recovery, and necessary explanatory motion.
+- **Annotated wireframe:** the wireframe plus concise rationale for hierarchy, content, actions, and surface choices.
+
+Do not produce a high-fidelity screen, design-system component specification, polished visual prototype, responsive production specification, or design-to-code output.
 
 ## Output structure
 
 ```markdown
-# Wireframe Specification
+# Interactive Low-Fidelity Wireframe
 
 ## Journey Context
 ...
@@ -144,24 +148,27 @@ Use the user's requested medium. If none is specified, choose the lightest mediu
 ## States and Recovery
 - ...
 
-## Component or Pattern Mapping
-- ...
-
-## Interaction Notes
+## Interaction and Motion Notes
 - ...
 
 ## Assumptions and Open Decisions
 - ...
+
+## UI Handoff Boundary
+- Decisions intentionally left for UI design:
 ```
 
-## Quality check
+## Wireframe check
 
 - Every screen or surface has one clear purpose.
-- The strongest visual focus matches the user's immediate need.
+- The strongest focus matches the user's immediate need.
 - The right information appears before the relevant decision.
 - Primary and secondary actions are distinguishable.
+- Spacing, alignment, grouping, and sizing are precise and consistent.
+- Hugeicons are used consistently where icons are necessary.
 - Progressive disclosure does not hide material consequences.
 - Surface choices preserve context and match decision weight.
 - The user can understand what happens next.
-- Back, change, exit, and recovery behavior are addressed where needed.
-- The wireframe communicates the solution without relying on final visual polish.
+- Back, change, cancel, exit, and recovery behavior work where needed.
+- Motion is used only to clarify behavior.
+- The artifact remains recognisably low fidelity and makes no claim of being final UI.
