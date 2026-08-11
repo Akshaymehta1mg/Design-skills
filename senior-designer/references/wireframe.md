@@ -11,6 +11,12 @@ A wireframe communicates how the UX solution works before finished UI production
 
 The fidelity boundary is not static versus interactive. A wireframe may be precise and clickable. It becomes out of scope when it starts resolving final brand styling, design-system implementation, production components, or visual polish.
 
+## Entry permission
+
+Create a wireframe only when the user explicitly asks for one or explicitly accepts it after it is offered as an alternative. A request for final UI, an already agreed solution, or the availability of enough context does not grant permission to substitute a wireframe.
+
+Check this before calling a visualization tool, writing HTML, or creating any artifact. If permission is missing, return to the orchestrator, offer the interactive low-fidelity wireframe, ask whether the user wants it, and stop.
+
 ## Before drawing
 
 Confirm:
@@ -172,3 +178,4 @@ Do not produce a high-fidelity screen, design-system component specification, po
 - Back, change, cancel, exit, and recovery behavior work where needed.
 - Motion is used only to clarify behavior.
 - The artifact remains recognisably low fidelity and makes no claim of being final UI.
+- The user explicitly requested or accepted the wireframe before artifact creation began.
