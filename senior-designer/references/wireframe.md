@@ -30,6 +30,21 @@ Confirm:
 
 If any of these are still assumptions, keep them visible in the wireframe notes.
 
+## Lock solution coverage
+
+Before translating the solution into screens, create a coverage map of the agreed experience:
+
+- entry and parent context;
+- agreed stages and outcome categories;
+- decisions and information moments;
+- alternate and recovery paths;
+- explanations, support, and post-completion behavior;
+- assumptions and unresolved branches.
+
+Map every agreed item to a screen, surface, state, or interaction. Preserve its intent and terminology unless a change is necessary for comprehension.
+
+Do not silently add, remove, merge, rename, or replace agreed parts of the solution. Mark a change as a proposal and explain its effect. Ask for confirmation only when the proposed wireframe would materially change the agreed solution; otherwise continue without adding another approval step.
+
 ## Plan each stage
 
 For every screen or surface, define:
@@ -76,18 +91,11 @@ Base the choice on context continuity, task depth, decision weight, information 
 
 ## Wireframe craft
 
-Low fidelity is not permission for careless construction. The wireframe should use:
+Load `wireframe-visual-language.md` before constructing the artifact.
 
-- accurate frame dimensions for the intended device;
-- precise and consistent spacing, alignment, grouping, and sizing;
-- a clear hierarchy expressed through position, scale, weight, and neutral contrast;
-- realistic interface content rather than placeholder text;
-- visually consistent controls and surface patterns;
-- icons from [Hugeicons Stroke Rounded](https://hugeicons.com/icons/stroke-rounded) when an icon is needed.
+When product screens are supplied, derive the wireframe's layout rhythm, density, navigation placement, component proportions, shape character, content grouping, hierarchy, action placement, icon treatment, and interaction patterns from those screens. Translate the result into black, white, and neutral greys. Preserve product-family resemblance without claiming pixel-perfect or design-system accuracy.
 
-Keep the visual language neutral and visibly unfinished. Do not resolve final colors, brand typography, illustration style, production components, design-system tokens, or decorative treatments.
-
-Existing product patterns may be inspected to preserve familiar behavior and structure. Do not query, map, or implement exact design-system components as part of the wireframe.
+When no product screen is supplied, use the default neutral construction system in `wireframe-visual-language.md`.
 
 ## Interaction and states
 
@@ -126,6 +134,8 @@ Match the output to the request while staying within the fidelity ceiling:
 
 Do not produce a high-fidelity screen, design-system component specification, polished visual prototype, responsive production specification, or design-to-code output.
 
+Keep the interactive wireframe and its design reasoning distinct. The default artifact view should prioritise the active phone screen and its state switcher. Put user-understanding notes, hierarchy rationale, assumptions, and open decisions in a separate notes view, collapsible panel, or secondary tab so they do not compete with the experience.
+
 ## Output structure
 
 ```markdown
@@ -133,6 +143,10 @@ Do not produce a high-fidelity screen, design-system component specification, po
 
 ## Journey Context
 ...
+
+## Solution Coverage
+- Agreed item → screen, surface, state, or interaction
+- Proposed changes requiring confirmation:
 
 ## Screen and Surface Map
 - ...
@@ -179,3 +193,7 @@ Do not produce a high-fidelity screen, design-system component specification, po
 - Motion is used only to clarify behavior.
 - The artifact remains recognisably low fidelity and makes no claim of being final UI.
 - The user explicitly requested or accepted the wireframe before artifact creation began.
+- Every agreed solution element is represented, or its omission or change was explicitly confirmed.
+- Supplied product screens informed the grayscale visual language without being copied pixel for pixel.
+- The phone or active screen remains the visual focus and design reasoning is kept secondary.
+- The rendered artifact passed the craft check in `wireframe-visual-language.md` before delivery.

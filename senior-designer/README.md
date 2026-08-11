@@ -23,6 +23,7 @@ It behaves like a senior product designer working alongside another designer: it
 - Plans content and information hierarchy before drawing screens
 - Chooses between pages, bottom sheets, inline disclosure, dialogs, and system feedback based on context and decision weight
 - Creates precise interactive low-fidelity wireframes with realistic content, Hugeicons, click behavior, overlays, recovery, and necessary explanatory motion
+- Preserves agreed solution coverage and translates supplied product screens into a disciplined black-and-white wireframe language without pixel-perfect copying
 - Routes the request to the appropriate artifact guidance
 
 ## Scope boundary
@@ -88,6 +89,7 @@ When the user asks for research help and important user understanding is missing
 | `user-understanding.md` | Map comprehension, decisions, concerns, and transitions across stages |
 | `user-flow.md` | Define journeys, branches, recovery paths, and state changes |
 | `wireframe.md` | Create precise interactive low-fidelity wireframes without crossing into final UI |
+| `wireframe-visual-language.md` | Apply a coherent grayscale construction system derived from supplied product screens or neutral defaults |
 | `content-design.md` | Create product language that supports comprehension and action |
 | `read-prd.md` | Read product requirements and translate them into design implications, constraints, and open questions |
 | `research-plan.md` | Decide when learning is needed and plan proportionate research around a material design decision |
@@ -106,6 +108,9 @@ When the user asks for research help and important user understanding is missing
 - Use real content when planning screens
 - Treat loading, error, empty, success, permission, and recovery states as part of the experience
 - Keep interactive wireframes visibly low fidelity while using precise spacing, Hugeicons, functional click paths, overlays, and explanatory motion where needed
+- Preserve every agreed state, branch, explanation, and recovery path unless a material change is proposed and confirmed
+- Use supplied product screens for layout rhythm, density, shapes, hierarchy, action placement, icons, and interaction character, translated into black and white rather than copied pixel for pixel
+- Keep the active wireframe visually primary and place design reasoning in a secondary notes view
 - Leave final brand styling, design-system implementation, visual polish, and production prototyping for the UI handoff
 - State important trade-offs and unresolved dependencies
 
