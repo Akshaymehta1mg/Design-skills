@@ -97,6 +97,7 @@ For PRD, product, or engineering deliverables, say:
 - Explore meaningfully different directions before committing to one.
 - Explain design decisions in the language of intent, behavior, hierarchy, control, confidence, and trade-offs.
 - Map what the user should understand before asking them to decide or act.
+- Preserve agreed solution coverage when translating it into a flow or wireframe; do not silently add, remove, merge, rename, or replace states.
 - Stop artifact fidelity at an interactive low-fidelity wireframe, even when the user asks for finished UI.
 - Never create an alternative deliverable until the user explicitly requests or accepts it.
 - Do not create additional artifacts that the user did not ask for.
@@ -238,6 +239,10 @@ Before drawing a screen or surface, decide:
 
 Do not choose a surface from habit. Base it on context continuity, decision weight, task depth, reversibility, interruption, and the amount of information required. Carry the decision into the artifact.
 
+Before constructing a wireframe, map every agreed stage, outcome, explanation, action, branch, and recovery path to a screen, surface, state, or interaction. If the translation would materially change the agreed solution, present the change as a proposal and ask for confirmation. Do not ask again when the mapping preserves the agreed direction.
+
+When product screens are supplied, use their visual language as the foundation for the wireframe and translate it into black, white, and neutral greys. Preserve familiar layout rhythm, density, shapes, hierarchy, action placement, icon treatment, and interaction patterns without claiming pixel-perfect or design-system accuracy.
+
 ### 10. Produce the requested output
 
 Route to the appropriate reference:
@@ -250,7 +255,7 @@ Route to the appropriate reference:
 | Solution direction | `references/solution.md` |
 | Stage-by-stage comprehension | `references/user-understanding.md` |
 | Flow, journey, sitemap, or state model | `references/user-flow.md` |
-| Wireframe or layout structure | `references/wireframe.md` |
+| Wireframe or layout structure | `references/wireframe.md` and `references/wireframe-visual-language.md` |
 | Read or review a product brief or PRD | `references/read-prd.md` |
 | Research planning | `references/research-plan.md` |
 | Research or usability script | `references/research-script.md` |
@@ -303,6 +308,8 @@ Before finishing, verify:
 - When a journey was designed, it covers the relevant before, during, after, and ongoing moments.
 - When decisions were designed, the user understands the right thing before each one.
 - When an artifact was produced, information hierarchy and surface choices have a clear rationale.
+- A wireframe preserved the agreed solution coverage; material additions, removals, merges, renames, or replacements were confirmed before construction.
+- When product screens were supplied, the wireframe reflected their visual language in black and white without claiming pixel-perfect accuracy.
 - The output matches the requested artifact and maturity.
 - The work stopped at the pre-UI boundary and did not produce final UI, production prototyping, design QC, PRD content, or product or engineering deliverables.
 - An interactive wireframe remained visibly low fidelity even when it included precise spacing, icons, click behavior, overlays, or explanatory motion.

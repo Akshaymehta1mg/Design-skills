@@ -97,6 +97,8 @@ When one of these deliverables is requested, Senior Designer states the boundary
 
 Its interactive wireframes may use precise spacing, realistic content, [Hugeicons Stroke Rounded](https://hugeicons.com/icons/stroke-rounded), clickable paths, overlays, recovery states, and motion when motion is necessary to explain behavior. They remain visibly low fidelity and do not resolve final colors, typography, components, brand styling, or visual polish.
 
+Wireframes preserve the agreed solution coverage. When product screens are supplied, Senior Designer carries their layout rhythm, density, shapes, hierarchy, action placement, icon treatment, and interaction patterns into a black-and-white wireframe without claiming pixel-perfect or design-system accuracy. The active wireframe remains visually primary while design reasoning stays in a secondary notes view.
+
 ### How it works with PRDs
 
 Senior Designer treats a product brief or PRD as an input.
@@ -294,6 +296,7 @@ Design-skills/
 │       ├── user-flow.md
 │       ├── user-story.md
 │       ├── user-understanding.md
+│       ├── wireframe-visual-language.md
 │       └── wireframe.md
 └── ux-eval/
     ├── README.md
